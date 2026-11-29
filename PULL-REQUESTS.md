@@ -2,7 +2,7 @@
 
 - feat(cli)!: freeze version 1 of the manifest and lockfile formats
 https://github.com/wimwenigerkind/odoopack/pull/17
-(2 days ago - MERGED)
+(3 days ago - MERGED)
 A package manager for Odoo addons
 Repository URL: https://github.com/wimwenigerkind/odoopack
 
@@ -134,7 +134,7 @@ Repository URL: https://github.com/dockware/dockware
 
 - Fix GitHub repo links
 https://github.com/vtsykun/packeton/pull/321
-(1 year ago - MERGED)
+(2 years ago - MERGED)
 :package: Private, self-hosted Packagist/Composer/Satis repository with unlimited private repos.
 Repository URL: https://github.com/vtsykun/packeton
 
