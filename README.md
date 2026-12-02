@@ -6,15 +6,15 @@
 
 ## Current Projects
 
-- [wimwenigerkind/odoopack-docs](https://github.com/wimwenigerkind/odoopack-docs) - 1 day ago
-- [wimwenigerkind/odoopack](https://github.com/wimwenigerkind/odoopack) - 1 day ago
-- [wimwenigerkind/setup-odoopack](https://github.com/wimwenigerkind/setup-odoopack) - 1 day ago
-- [wimwenigerkind/clockify-mcp](https://github.com/wimwenigerkind/clockify-mcp) - 1 day ago
-- [wimwenigerkind/go-scim-gin](https://github.com/wimwenigerkind/go-scim-gin) - 1 day ago
+- [wimwenigerkind/odoopack-docs](https://github.com/wimwenigerkind/odoopack-docs) - today
+- [wimwenigerkind/odoopack](https://github.com/wimwenigerkind/odoopack) - 2 days ago
+- [wimwenigerkind/setup-odoopack](https://github.com/wimwenigerkind/setup-odoopack) - 2 days ago
+- [wimwenigerkind/clockify-mcp](https://github.com/wimwenigerkind/clockify-mcp) - 2 days ago
+- [wimwenigerkind/go-scim-gin](https://github.com/wimwenigerkind/go-scim-gin) - 2 days ago
 
 ## Some of my recent pull requests
 
-- https://github.com/wimwenigerkind/odoopack/pull/17 - 5 days ago
+- https://github.com/wimwenigerkind/odoopack/pull/17 - 6 days ago
 
 
 ## Stats

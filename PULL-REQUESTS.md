@@ -2,7 +2,7 @@
 
 - feat(cli)!: freeze version 1 of the manifest and lockfile formats
 https://github.com/wimwenigerkind/odoopack/pull/17
-(5 days ago - MERGED)
+(6 days ago - MERGED)
 A package manager for Odoo addons
 Repository URL: https://github.com/wimwenigerkind/odoopack
 
@@ -128,7 +128,7 @@ Repository URL: https://github.com/dockware/dockware
 
 - Add shopware 6.6.10.5
 https://github.com/dockware/dockware/pull/267
-(1 year ago - MERGED)
+(2 years ago - MERGED)
 Managed Shopware 6 Docker setups with dockware. Run any Shopware 6 version within minutes (locally) in Docker
 Repository URL: https://github.com/dockware/dockware
 
