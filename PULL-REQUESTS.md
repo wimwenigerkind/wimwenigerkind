@@ -14,7 +14,7 @@ Repository URL: https://github.com/goreleaser/goreleaser
 
 - Add HiveStatus domain verification template
 https://github.com/Domain-Connect/Templates/pull/969
-(7 months ago - MERGED)
+(8 months ago - MERGED)
 Templates for use in the Domain Connect Protocol
 Repository URL: https://github.com/Domain-Connect/Templates
 
