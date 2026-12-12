@@ -8,7 +8,7 @@ Repository URL: https://github.com/wimwenigerkind/odoopack
 
 - feat: add iru custom apps publisher
 https://github.com/goreleaser/goreleaser/pull/6709
-(4 months ago - MERGED)
+(5 months ago - MERGED)
 Release engineering, simplified
 Repository URL: https://github.com/goreleaser/goreleaser
 
@@ -116,7 +116,7 @@ Repository URL: https://github.com/dockware/dockware
 
 - Keycloak login integration
 https://github.com/vtsykun/packeton/pull/323
-(1 year ago - CLOSED)
+(2 years ago - CLOSED)
 :package: Private, self-hosted Packagist/Composer/Satis repository with unlimited private repos.
 Repository URL: https://github.com/vtsykun/packeton
 
