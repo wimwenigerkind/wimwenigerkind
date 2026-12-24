@@ -6,15 +6,15 @@
 
 ## Current Projects
 
-- [wimwenigerkind/nixcfg](https://github.com/wimwenigerkind/nixcfg) - 6 days ago
+- [wimwenigerkind/nixcfg](https://github.com/wimwenigerkind/nixcfg) - 1 week ago
 - [wimwenigerkind/odoopack](https://github.com/wimwenigerkind/odoopack) - 1 week ago
 - [wimwenigerkind/nur-packages](https://github.com/wimwenigerkind/nur-packages) - 1 week ago
-- [wimwenigerkind/dotfiles](https://github.com/wimwenigerkind/dotfiles) - 1 week ago
+- [wimwenigerkind/dotfiles](https://github.com/wimwenigerkind/dotfiles) - 2 weeks ago
 - [wimwenigerkind/odoopack-spec](https://github.com/wimwenigerkind/odoopack-spec) - 2 weeks ago
 
 ## Some of my recent pull requests
 
-- https://github.com/wimwenigerkind/odoopack/pull/17 - 3 weeks ago
+- https://github.com/wimwenigerkind/odoopack/pull/17 - 4 weeks ago
 
 
 ## Stats
