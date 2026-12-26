@@ -14,7 +14,7 @@
 
 ## Some of my recent pull requests
 
-- https://github.com/wimwenigerkind/odoopack/pull/17 - 4 weeks ago
+- https://github.com/wimwenigerkind/odoopack/pull/17 - 1 month ago
 
 
 ## Stats

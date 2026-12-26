@@ -2,7 +2,7 @@
 
 - feat(cli)!: freeze version 1 of the manifest and lockfile formats
 https://github.com/wimwenigerkind/odoopack/pull/17
-(4 weeks ago - MERGED)
+(1 month ago - MERGED)
 A package manager for Odoo addons
 Repository URL: https://github.com/wimwenigerkind/odoopack
 
