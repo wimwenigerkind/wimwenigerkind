@@ -1,5 +1,11 @@
 #### 🔀 My recent pull requests
 
+- fix(keyset): bind an array sort value as one parameter
+https://github.com/wimwenigerkind/paginate/pull/7
+(1 day ago - MERGED)
+
+Repository URL: https://github.com/wimwenigerkind/paginate
+
 - feat(cli)!: freeze version 1 of the manifest and lockfile formats
 https://github.com/wimwenigerkind/odoopack/pull/17
 (1 month ago - MERGED)
