@@ -2,7 +2,7 @@
 
 - fix(keyset): bind an array sort value as one parameter
 https://github.com/wimwenigerkind/paginate/pull/7
-(2 days ago - MERGED)
+(3 days ago - MERGED)
 
 Repository URL: https://github.com/wimwenigerkind/paginate
 
