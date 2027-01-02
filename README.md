@@ -6,15 +6,15 @@
 
 ## Current Projects
 
-- [wimwenigerkind/mkdocs-wim-wenigerkind](https://github.com/wimwenigerkind/mkdocs-wim-wenigerkind) - 4 days ago
-- [wimwenigerkind/paginate](https://github.com/wimwenigerkind/paginate) - 4 days ago
-- [wimwenigerkind/clockify-mcp](https://github.com/wimwenigerkind/clockify-mcp) - 6 days ago
-- [wimwenigerkind/nixcfg](https://github.com/wimwenigerkind/nixcfg) - 6 days ago
-- [wimwenigerkind/dotfiles](https://github.com/wimwenigerkind/dotfiles) - 6 days ago
+- [wimwenigerkind/mkdocs-wim-wenigerkind](https://github.com/wimwenigerkind/mkdocs-wim-wenigerkind) - 5 days ago
+- [wimwenigerkind/paginate](https://github.com/wimwenigerkind/paginate) - 5 days ago
+- [wimwenigerkind/clockify-mcp](https://github.com/wimwenigerkind/clockify-mcp) - 1 week ago
+- [wimwenigerkind/nixcfg](https://github.com/wimwenigerkind/nixcfg) - 1 week ago
+- [wimwenigerkind/dotfiles](https://github.com/wimwenigerkind/dotfiles) - 1 week ago
 
 ## Some of my recent pull requests
 
-- https://github.com/wimwenigerkind/paginate/pull/7 - 4 days ago
+- https://github.com/wimwenigerkind/paginate/pull/7 - 5 days ago
 
 - https://github.com/wimwenigerkind/odoopack/pull/17 - 1 month ago
 
